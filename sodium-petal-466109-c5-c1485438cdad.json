@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "sodium-petal-466109-c5",
+  "private_key_id": "c1485438cdad655365696066b48ad0b1c27fe21a",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQDe+Oj2abhnlk6E\nTaSU/TnekosYi03J4tZCQxjhmg1mBponWbj5Be9POzMzDkOmogE6vd4deAa/iMgA\n3xcRz1JlciyIqqzOzZJsN+joXs9eLsL16fKjEUnOM8hsY+lsMaZH7c9Vothcz0KU\nJb+ngZpH6BNfrqZVKt9qO7V7hO2q6UC15cJ8ZANO7SPsH3bPZA4hp0W90lN4man9\nWyQ62vz7nl+szoTOdiH7cEhLdDP/D1JiqE6VxjDDPFJ0hfSpSudBx5HT72XSA5Q5\nj6kr4hts+vmKOqcbM213Z0A4Pz8EbiMy9dHmRlP5Bvo0UlhJAydrAITfGDsFTNs1\nwGjT6lFxAgMBAAECggEABJM9bn71WHTKWCcisybuBs3hekezeSrFJDdtvYVUdI06\noQeThtKTGkBX+Np4U2U8Grk2I0so8kmrdu8c8VHcejXpSYWdBaJMuJk+F3SIk0Fo\n4TRjdOqgJdHEsUqsibqME6pCyJpOj7r1/gW3RMfhQ0v1B8/U3GcEjhC7FNWBrfHQ\n/t2oDUbFQSlZAQLcQ/kAJypbLip7meBy6L2Sv0/n2vc/SNPKP4ANyLbQpHUJJ8td\ndBOnJCIm5TS6xO8YW7t24yAmNG7IaQBsgOnYqaZNgjggs08qiWOoPN5Qzw49Y2lU\nbmNT6Oy5UVePnUd74eaW8wTp6TlsNJjT70zdBWRzsQKBgQD8u/QzfXE0EBXL94ez\nvjQ8JCIJMTRJ7qjCDI0fqDE9TwViAfwWewn19GdqjRHUAhEoBcEzb34EKxcga9sU\nPHzKtw7xjZXfQ6aACh4RzW7GUIJ4DFixjS2aV/Q8lHLKF4ATWYHYRr80IURfipc4\nlooZSilaaJ9hHdAerVE7ssFO2QKBgQDh2oDsPgrWfhJ4M9JLsHnNfCmOHlywhR/r\nqhXus8IhvTxH2YsrsFAuWyjHzKDLfANmrHUIcFPgYNGs4vPT8Oh0ecV18xCxAIWg\nbHxhWix8FdRTuEGmQVB5Ht40089rC4m4JIEyWlm4+57SqYWZXZK8cFiVSBnetRSZ\nGYjc1wQoWQKBgQDQvKvEmyaUSXS3MYny+nVJ9s3lqa32Ihdfrd4g91kzucBIYjtC\nlfx0F5gSeNDwuYRR+e7H/J2n8672KB6ZaBvpkafV+Yp/C/DIb5LGQVXslTIs1IWs\nn126zEn8ft8P6rjtQk/rwQLKm29NOboMEsmceZQOB7sbCvSJYbxmAg2GgQKBgQDH\n4uyLKPXKk9Wg0KxkFJIYTLUydKiwCYIQvn2evzUnSyXYqS5EwkyUWlWjTvVYYi9Y\nZXVGvLNfOBEaI9qMTwBMZaFfHHo/TSj2rE0AlCAeyesbFU306IViTPF4a6V9Jb8D\nXDuD5vbVgswzwZjd/TTq1btwk1liA31xamn4mcuyMQKBgA2rhtUkenTkEw320VKJ\nNybP4HaxNOp3Xb2uv82bE0JlStJT4V2vAIAtE2oomGWjBkpWdmJbRFMKcb04ViQb\nzlh5dw9SKqKZS1FtOV0JrTd2iK5AZjJNdoXRVgzhkwkzbS0EV9f7Z5+6QbCLuksv\nnG/sSzCEMNYArewgW/xBSETc\n-----END PRIVATE KEY-----\n",
+  "client_email": "rxguardian-ocr-agent@sodium-petal-466109-c5.iam.gserviceaccount.com",
+  "client_id": "107627244459285218050",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/rxguardian-ocr-agent%40sodium-petal-466109-c5.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}

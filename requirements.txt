@@ -1,0 +1,16 @@
+streamlit
+python-dotenv
+transformers
+torch
+Pillow
+fitz  # alias for PyMuPDF
+langchain
+chromadb
+unstructured
+sentence-transformers
+ollama
+langchain-community
+sentence-transformers
+langchain-huggingface
+pytesseract
+tesseract
